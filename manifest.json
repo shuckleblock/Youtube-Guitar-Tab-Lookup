@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Guitar Tabs Finder",
+  "version": "3.2",
+  "description": "Automatically find guitar tabs on Ultimate Guitar for songs playing on YouTube",
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
